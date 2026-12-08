@@ -1,12 +1,12 @@
 {
-  "hot_last_run": 1796761784,
-  "last_success_at": 1796763537,
-  "last_updated_at": 1796760390,
+  "hot_last_run": 1796763951,
+  "last_success_at": 1796764086,
+  "last_updated_at": 1796763729,
   "max_target_id": 220792,
   "outage_since": 0,
   "per_page": 50,
   "refresh_cycles": 24,
-  "refresh_last_id": 170984,
+  "refresh_last_id": 173240,
   "schema_version": 2,
   "seed_complete": true,
   "seed_last_id": 218739
